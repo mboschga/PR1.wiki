@@ -23,6 +23,9 @@ I el dataset resultant, en format .csv
 - xxxx.csv
 
 ## Recursos i Bibliografia
-Lawson, R. (2015). Web Scraping with Python. Packt Publishing Ltd. Chapter 2. Scraping the Data.
 
-Mitchel, R. (2015). Web Scraping with Python: Collecting Data from the Modern Web. O'Reilly Media, Inc. Chapter 1. Your First Web Scraper.
+Llibre manual: Richard Lawson. Web Scraping with Python. Packt Publishing Ltd, 2015
+
+https://github.com/datalifecicleuoc/web-scraping/blob/master/Ejercicio%207.pdf
+
+https://github.com/tteguayco/Web-scraping
