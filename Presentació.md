@@ -2,8 +2,12 @@
 
 ## Descripció
 En el marc del Master Universitari de Ciències de Dades, de la Universitat Oberta de Catalunya, hi trobem l'assignatura Tipologia i Cicle de Vida de les Dades.
+
 El present respositori recull el resultat de les tasques corresponents a la Pràctica1: Web scraping.
 
+En concret, l'objectiu de la pràctica és la d'obtenir un dataset després d'aplicar tècniques de webscraping a la web www.formulatv.com que recull informació d'audiències a Espanya. 
+
+Aquest procediment s'ha generat utilitzant python coim a llenguatge de programació.
 
 ## Membres del grup
 Aquesta pràctica compta amb les contribucions de:
