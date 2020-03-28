@@ -1,4 +1,4 @@
-# Práctica 1: Web scraping
+# Pràctica 1: Web scraping
 
 ## Descripció
 En el marc del Master Universitari de Ciències de Dades, de la Universitat Oberta de Catalunya, hi trobem l'assignatura Tipologia i Cicle de Vida de les Dades.
