@@ -7,7 +7,7 @@ El present respositori recull el resultat de les tasques corresponents a la Prà
 
 En concret, l'objectiu de la pràctica és la d'obtenir un dataset després d'aplicar tècniques de webscraping a la web www.formulatv.com que recull informació d'audiències a Espanya. 
 
-Aquest procediment s'ha generat utilitzant python coim a llenguatge de programació.
+Aquest procediment s'ha generat utilitzant python com a llenguatge de programació.
 
 ## Membres del grup
 Aquesta pràctica compta amb les contribucions de:
@@ -17,10 +17,10 @@ Aquesta pràctica compta amb les contribucions de:
 ## Descripció dels fitxers
 Els fitxers que s'han generat són de dos tipus:
 El codi font per a executar l'scraping de la web www.formulatv.com/audiencias
-- xxxxx
+- scraper-1Q-year2019.ipynb
 
 I el dataset resultant, en format .csv
-- xxxx.csv
+- export_1Q_year_2019.csv
 
 ## Recursos i Bibliografia
 
